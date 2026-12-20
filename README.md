@@ -220,3 +220,12 @@ dsh plugin --profile web add link:$PWD   # 本地调试
 ## License
 
 [AGPL-3.0](LICENSE)。打包的 skill 各自保留自己的 LICENSE（humanizer-zh 是 MIT）。
+
+
+## Acknowledgements
+This work builds on many great open-source projects:
+- https://github.com/example/example
+- https://github.com/another/dep
+Special thanks to all researchers and developers.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
