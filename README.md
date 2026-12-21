@@ -242,3 +242,10 @@ MIT
 By submitting a pull request, you agree your contributions are licensed under Apache 2.0.
 ## License
 [![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=Ethanmorran/dsh-guizang-design)](https://github.com/Ethanmorran/dsh-guizang-design/graphs/contributors)
+## 📄 License
+MIT
